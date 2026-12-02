@@ -1,4 +1,4 @@
-# 📉 Customer Churn Prediction
+# Customer Churn Prediction
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
@@ -14,7 +14,7 @@ This project predicts which customers are likely to **churn** (stop using a serv
 
 ---
 
-## 🏆 Results
+## Results
 
 | Model | Accuracy | ROC-AUC |
 |---|:---:|:---:|
@@ -31,7 +31,7 @@ This project predicts which customers are likely to **churn** (stop using a serv
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 <!-- TODO: replace with your dataset details -->
 - **Source:** `<dataset name / link>`
@@ -41,7 +41,7 @@ This project predicts which customers are likely to **churn** (stop using a serv
 
 ---
 
-## 🔬 Methodology
+## Methodology
 
 1. **Data cleaning**: handling missing values, removing duplicates, fixing types
 2. **Exploratory Data Analysis**: distributions, correlations, churn rate by segment
@@ -56,7 +56,7 @@ This project predicts which customers are likely to **churn** (stop using a serv
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 <!-- TODO: adjust to match your actual files -->
 ```
@@ -71,7 +71,7 @@ CHURN/
 
 ---
 
-## ⚙️ Installation & Usage
+## Installation & Usage
 
 ```bash
 # clone the repository
@@ -92,13 +92,13 @@ python main.py
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Python** · **pandas** · **NumPy** · **scikit-learn** · **XGBoost** · **PyTorch** · **Matplotlib / Seaborn**
 
 ---
 
-## 🚀 Future Work
+## Future Work
 
 - Hyperparameter tuning (Optuna / GridSearchCV)
 - Add Precision, Recall and F1, which matter for imbalanced churn data
@@ -106,8 +106,3 @@ python main.py
 - Deploy the best model as a simple API or Streamlit dashboard
 
 ---
-
-## 📬 Contact
-
-**Konstantinos Mantelos**
-[LinkedIn](<your-linkedin-url>) · [Email](mailto:<your-email>)
